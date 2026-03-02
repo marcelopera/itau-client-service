@@ -1,4 +1,4 @@
-package br.com.truta;
+package br.com.truta.clients;
 
 import org.eclipse.microprofile.rest.client.inject.RegisterRestClient;
 
@@ -22,7 +22,7 @@ import java.util.Set;
  * }
  */
 @RegisterRestClient(baseUri = "https://stage.code.quarkus.io/api")
-public interface MyRemoteService {
+public interface CompraClient {
 
     @GET
     @Path("/extensions")
